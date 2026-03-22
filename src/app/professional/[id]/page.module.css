@@ -1,0 +1,70 @@
+.container {
+  padding: 16px;
+  animation: fadeIn 0.4s ease-out;
+  padding-bottom: 120px; /* Space for floating bar */
+}
+
+/* Header & Profile (same as before) */
+.header { display: flex; align-items: center; gap: 16px; margin-bottom: 24px; }
+.backIcon { width: 40px; height: 40px; border-radius: 50%; display: flex; align-items: center; justify-content: center; background-color: var(--secondary); color: var(--foreground); transition: background-color 0.2s; }
+.title { font-size: 1.25rem; font-weight: 800; color: var(--foreground); margin: 0; }
+.profileSection { background-color: var(--card-bg); border-radius: 20px; padding: 20px; box-shadow: var(--shadow-sm); border: 1px solid var(--border); margin-bottom: 24px; }
+.profileHeader { display: flex; align-items: center; gap: 16px; margin-bottom: 16px; padding-bottom: 16px; border-bottom: 1px solid var(--border); }
+.profileImage { border-radius: 50%; border: 3px solid var(--primary-light); box-shadow: 0 4px 10px rgba(0,0,0,0.1); }
+.name { font-size: 1.5rem; font-weight: 800; color: var(--foreground); margin-bottom: 8px; }
+.rating { display: flex; align-items: center; gap: 6px; color: var(--accent); font-size: 1rem; font-weight: 700; }
+.contactRow { display: flex; align-items: center; gap: 12px; color: var(--text-muted); font-size: 1rem; }
+.icon { color: var(--primary); }
+
+/* Services Section */
+.sectionTitle { font-size: 1.25rem; font-weight: 800; color: var(--foreground); margin-bottom: 16px; }
+.typesList { display: flex; flex-direction: column; gap: 12px; }
+.typeGroup { background-color: var(--card-bg); border-radius: 12px; border: 1px solid var(--border); overflow: hidden; box-shadow: var(--shadow-sm); }
+.typeHeader { padding: 16px; display: flex; justify-content: space-between; align-items: center; font-weight: 700; font-size: 1.1rem; color: var(--foreground); cursor: pointer; transition: background-color 0.2s; }
+.typeHeaderActive { background-color: var(--secondary); border-bottom: 1px solid var(--border); }
+.servicesList { padding: 12px; display: flex; flex-direction: column; gap: 12px; background-color: var(--background); }
+.serviceCard { display: flex; gap: 12px; background-color: var(--card-bg); padding: 14px; border-radius: 12px; border: 1px solid var(--border); cursor: pointer; transition: all 0.2s; }
+.serviceCardSelected { border-color: var(--primary); background-color: rgba(59, 130, 246, 0.05); }
+.serviceCheck { display: flex; align-items: center; justify-content: center; }
+.checkedIcon { color: var(--primary); }
+.uncheckedIcon { color: var(--text-muted); opacity: 0.5; }
+.serviceContent { flex: 1; }
+.serviceHeader { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 8px; }
+.serviceTitle { font-size: 1rem; font-weight: 700; color: var(--foreground); }
+.servicePrice { font-weight: 800; color: var(--primary); background-color: var(--primary-light); color: white; padding: 2px 10px; border-radius: 20px; font-size: 0.85rem; }
+.serviceDescription { color: var(--text-muted); font-size: 0.85rem; line-height: 1.4; }
+
+/* Floating Bar */
+.floatingBar { position: fixed; bottom: 70px; left: 0; width: 100%; max-width: 480px; left: 50%; transform: translateX(-50%); background-color: var(--card-bg); border-top: 1px solid var(--border); padding: 16px; padding-bottom: calc(16px + env(safe-area-inset-bottom, 0px)); display: flex; justify-content: space-between; align-items: center; box-shadow: 0 -4px 10px rgba(0,0,0,0.05); z-index: 99; animation: fadeIn 0.3s ease-out; }
+.floatingInfo { display: flex; flex-direction: column; gap: 4px; }
+.totalPrice { font-size: 1.1rem; font-weight: 800; color: var(--foreground); }
+.totalPrice span { color: var(--primary); }
+.priceNote { font-size: 0.75rem; color: var(--accent); font-weight: 600; }
+.orderBtn { background-color: var(--primary); color: white; border: none; padding: 12px 24px; border-radius: 12px; font-weight: 700; font-size: 1rem; cursor: pointer; transition: transform 0.2s; font-family: inherit; }
+.orderBtn:active { transform: scale(0.95); }
+
+/* Modal */
+.modalOverlay { position: fixed; top: 0; left: 0; width: 100%; height: 100%; background-color: rgba(0,0,0,0.5); z-index: 200; display: flex; align-items: center; justify-content: center; padding: 16px; animation: fadeIn null; }
+.modalContent { background-color: var(--card-bg); width: 100%; max-width: 400px; border-radius: 20px; padding: 20px; box-shadow: var(--shadow-lg); animation: fadeIn 0.3s ease-out; }
+.modalHeader { display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px; }
+.modalHeader h3 { font-size: 1.25rem; font-weight: 800; color: var(--foreground); }
+.closeBtn { background: none; border: none; font-size: 1.5rem; color: var(--text-muted); cursor: pointer; }
+.warningBox { display: flex; align-items: flex-start; gap: 10px; background-color: rgba(245, 158, 11, 0.1); padding: 12px; border-radius: 12px; margin-bottom: 20px; }
+.warningIcon { color: var(--accent); flex-shrink: 0; }
+.warningBox span { color: var(--accent); font-weight: 700; font-size: 0.9rem; line-height: 1.4; }
+.selectedSummary { display: flex; justify-content: space-between; background-color: var(--secondary); padding: 12px; border-radius: 12px; margin-bottom: 20px; font-size: 0.95rem; }
+.selectedSummary strong { color: var(--primary); }
+.formGroup { display: flex; flex-direction: column; gap: 8px; margin-bottom: 24px; }
+.formGroup label { font-size: 0.95rem; font-weight: 700; color: var(--foreground); }
+.formGroup textarea { padding: 12px; border-radius: 12px; border: 1px solid var(--border); background-color: var(--secondary); color: var(--foreground); font-family: inherit; resize: none; }
+.formGroup textarea:focus { outline: none; border-color: var(--primary); }
+.submitBtn { width: 100%; background-color: var(--primary); color: white; border: none; padding: 14px; border-radius: 12px; font-weight: 800; font-size: 1.1rem; cursor: pointer; transition: transform 0.2s; font-family: inherit; }
+.submitBtn:active { transform: scale(0.98); }
+
+/* Success State */
+.successState { display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 60px 16px; text-align: center; gap: 16px; }
+.successIcon { color: var(--primary); margin-bottom: 8px; }
+.successState h2 { font-size: 1.5rem; font-weight: 800; color: var(--foreground); }
+.successState p { color: var(--text-muted); font-size: 1.05rem; line-height: 1.5; }
+.summaryText { font-weight: 700; color: var(--foreground) !important; margin-top: 16px; padding: 12px; background-color: var(--secondary); border-radius: 12px; width: 100%; }
+.backButton { margin-top: 24px; width: 100%; background-color: var(--primary); color: white; padding: 14px; border-radius: 12px; font-weight: 700; text-decoration: none; display: block; }

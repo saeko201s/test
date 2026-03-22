@@ -1,5 +1,6 @@
+import Link from 'next/link';
 import Image from 'next/image';
-import { Star, Phone, Briefcase, DollarSign } from 'lucide-react';
+import { Star, Phone, Briefcase } from 'lucide-react';
 import { Professional } from '@/data/mockData';
 import styles from './ProfessionalCard.module.css';
 
@@ -9,7 +10,7 @@ interface Props {
 
 export default function ProfessionalCard({ professional }: Props) {
   return (
-    <div className={styles.card}>
+    <Link href={`/professional/${professional.id}`} className={styles.card}>
       <div className={styles.header}>
         <div className={styles.imageContainer}>
           <Image 
@@ -38,11 +39,7 @@ export default function ProfessionalCard({ professional }: Props) {
           <Phone size={16} className={styles.icon} />
           <span dir="ltr">{professional.phone}</span>
         </div>
-        <div className={styles.detailRow}>
-          <DollarSign size={16} className={styles.icon} />
-          <span className={styles.price}>{professional.price}</span>
-        </div>
       </div>
-    </div>
+    </Link>
   );
 }
