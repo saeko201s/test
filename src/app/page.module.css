@@ -1,0 +1,74 @@
+.container {
+  padding: 16px;
+  animation: fadeIn 0.5s ease-out;
+}
+
+.header {
+  margin-bottom: 24px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 8px;
+}
+
+.logo {
+  width: 40px;
+  height: 40px;
+  background: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 100%);
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(59, 130, 246, 0.3);
+}
+
+.title {
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: var(--foreground);
+  background: linear-gradient(to left, var(--primary), var(--primary-light));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.subtitle {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  margin-right: 52px; /* Align with title */
+}
+
+.sliderSection {
+  margin-bottom: 32px;
+}
+
+.professionalsSection {
+  margin-bottom: 24px;
+}
+
+.sectionHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.sectionTitle {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--foreground);
+}
+
+.badge {
+  background-color: rgba(245, 158, 11, 0.15); /* Accent color light */
+  color: var(--accent);
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+.grid {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}

@@ -1,0 +1,59 @@
+.bottomNav {
+  position: absolute; /* Using absolute inside relative mobile container */
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 70px;
+  background-color: var(--glass-bg);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-top: 1px solid var(--glass-border);
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  z-index: 100;
+  padding-bottom: env(safe-area-inset-bottom, 10px);
+}
+
+.navItem {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 8px 16px;
+  color: var(--text-muted);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  position: relative;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.icon {
+  margin-bottom: 4px;
+  transition: transform 0.3s ease;
+}
+
+.label {
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.navItem.active {
+  color: var(--primary);
+}
+
+.navItem.active .icon {
+  transform: translateY(-4px);
+  color: var(--primary);
+}
+
+.navItem.active::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 20px;
+  height: 3px;
+  background-color: var(--primary);
+  border-radius: 0 0 4px 4px;
+}

@@ -1,0 +1,28 @@
+.container {
+  padding: 16px;
+  animation: fadeIn 0.4s ease-out;
+}
+
+.header {
+  margin-bottom: 24px;
+  text-align: center;
+}
+
+.title {
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: var(--foreground);
+  margin-bottom: 8px;
+}
+
+.subtitle {
+  color: var(--text-muted);
+  font-size: 0.95rem;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /* 2 columns for mobile layout */
+  gap: 16px;
+  padding-bottom: 20px;
+}
